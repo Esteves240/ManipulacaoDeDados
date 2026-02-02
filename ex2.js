@@ -73,3 +73,18 @@ const palavras = ["JavaScript", "HTML", "CSS", "Python", "Java", "C"];
 const palavrasLongas = palavras.filter(palavra => palavra.length > 5);
 
 console.log(palavrasLongas)
+
+
+
+// Exercício 3.3: Filtrar transações por tipo e valor
+// Filtre transações do tipo "débito" com valor maior que 100€
+const transacoes = [
+{ tipo: "crédito", valor: 500, descricao: "Salário" },
+{ tipo: "débito", valor: 150, descricao: "Compras" },
+{ tipo: "débito", valor: 50, descricao: "Combustível" },
+{ tipo: "débito", valor: 200, descricao: "Renda" }
+];
+
+const debitoMaiorCem = transacoes.filter(transacao => transacao.tipo === "débito" && transacao.valor > 100);
+
+console.log(debitoMaiorCem);
