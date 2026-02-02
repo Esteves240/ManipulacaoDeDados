@@ -17,7 +17,16 @@ const inventario = [
 
 
 //- filter para achar produtos em stock e com preços abaixo de 100 euros;
-function produtosEmStockPrecoMenorCem() {
-  return inventario.filter(produto => produto.emStock === true && produto.preco < 100);
+// function produtosEmStockPrecoMenorCem() {
+//   return inventario.filter(produto => produto.emStock === true && produto.preco < 100);
+// }
+// console.log(produtosEmStockPrecoMenorCem());
+
+
+//- Utilize o some para identificar se possui algum elemento sem estoque e em seguida liste quais;
+function produtosSemStock(){
+    const semStock = inventario.some(produto => produto.emStock === false);
+    const semStockLista = inventario.filter(produto => produto.emStock === false);
+    return {semStock, semStockLista}
 }
-console.log(produtosEmStockPrecoMenorCem());
+console.log(produtosSemStock())
