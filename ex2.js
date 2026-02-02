@@ -88,3 +88,20 @@ const transacoes = [
 const debitoMaiorCem = transacoes.filter(transacao => transacao.tipo === "débito" && transacao.valor > 100);
 
 console.log(debitoMaiorCem);
+
+
+// ============================================================
+// TEMA 4: find(), some(), every() - 3 EXERCÍCIOS
+// ============================================================
+// Exercício 4.1: Encontrar utilizador por username
+// Use find para encontrar o utilizador com username "admin"
+const utilizadores = [
+{ id: 1, username: "joao123", role: "user" },
+{ id: 2, username: "admin", role: "admin" },
+{ id: 3, username: "maria456", role: "user" }
+];
+
+const findUsername = utilizadores.find(user => user.username === "admin")
+
+console.log(findUsername)
+
