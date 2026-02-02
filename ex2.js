@@ -121,3 +121,17 @@ const produtosSemStock = estoque.some(product=> product.stock === 0);
 console.log(produtosSemStock)
 
 
+
+// Exercício 4.3: Verificar se todos passaram
+// Use every para verificar se todos os alunos têm média >= 9.5
+const alunos = [
+{ nome: "Ana", media: 15.5 },
+{ nome: "Bruno", media: 12.0 },
+{ nome: "Carla", media: 18.5 },
+{ nome: "Daniel", media: 14.0 }
+];
+
+const mediaPositiva = alunos.every(nota=> nota.media >= 9.5)
+
+console.log(mediaPositiva)
+
