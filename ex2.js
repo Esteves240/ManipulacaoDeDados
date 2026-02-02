@@ -105,3 +105,19 @@ const findUsername = utilizadores.find(user => user.username === "admin")
 
 console.log(findUsername)
 
+
+
+// Exercício 4.2: Verificar se há produtos esgotados
+// Use some para verificar se existe algum produto com stock === 0
+console.log("Exercício 4.2: Verificar produtos esgotados");
+const estoque = [
+{ produto: "Camisa", stock: 10 },
+{ produto: "Calça", stock: 5 },
+{ produto: "Sapatos", stock: 0 }
+];
+
+const produtosSemStock = estoque.some(product=> product.stock === 0);
+
+console.log(produtosSemStock)
+
+
