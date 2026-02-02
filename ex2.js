@@ -17,4 +17,18 @@ function nomesCompletos() {
   })
 }
 
-console.log(nomesCompletos())
+console.log(nomesCompletos());
+
+
+// Exercício 2.2: Aplicar IVA aos preços
+// Use map para adicionar 23% de IVA a cada preço
+// Retorne objetos com precoSemIVA e precoComIVA
+const precosSemIVA = [100, 250, 50, 1200];
+
+function precosCSIVA() {
+  return precosSemIVA.map(function(precoSemIVA) {
+    const precoComIVA = (precoSemIVA * 1.23).toFixed(2);
+    return { precosSemIVA: precoSemIVA, precoComIVA: precoComIVA };
+  });
+}
+console.log(precosCSIVA())
