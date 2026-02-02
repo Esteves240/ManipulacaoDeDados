@@ -8,3 +8,9 @@ const inventario = [
 { id: 7, nome: "Trotinete Elétrica", preco: 450, categoria: ["Lazer", "Mobilidade"], emStock: false },
 { id: 8, nome: "Rato Sem Fios Vertical", preco: 55, categoria: ["Informática", "Periféricos"], emStock: true }
 ];
+
+//- filter para achar produtos em stock;
+function produtosEmStock() {
+  return inventario.filter(produto => produto.emStock === true);
+}
+console.log(produtosEmStock());
