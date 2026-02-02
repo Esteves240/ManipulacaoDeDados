@@ -32,3 +32,31 @@ function precosCSIVA() {
   });
 }
 console.log(precosCSIVA())
+
+
+
+// Exercício 2.3: Formatar datas
+// Use map para formatar as datas no formato "DD/MM/AAAA"
+console.log("Exercício 2.3: Formatar datas");
+const datas = [
+{ dia: 15, mes: 3, ano: 2024 },
+{ dia: 1, mes: 12, ano: 2023 },
+{ dia: 25, mes: 6, ano: 2024 }
+];
+
+const datasFormatadas = datas.map(data => {
+  let dia = data.dia;
+  let mes = data.mes;
+
+  if (dia < 10) {
+    dia = "0" + dia;
+  }
+
+  if (mes < 10) {
+    mes = "0" + mes;
+  }
+
+  return `${dia}/${mes}/${data.ano}`;
+});
+
+console.log(datasFormatadas);
