@@ -10,7 +10,14 @@ const inventario = [
 ];
 
 //- filter para achar produtos em stock;
-function produtosEmStock() {
-  return inventario.filter(produto => produto.emStock === true);
+// function produtosEmStock() {
+//   return inventario.filter(produto => produto.emStock === true);
+// }
+// console.log(produtosEmStock());
+
+
+//- filter para achar produtos em stock e com preços abaixo de 100 euros;
+function produtosEmStockPrecoMenorCem() {
+  return inventario.filter(produto => produto.emStock === true && produto.preco < 100);
 }
-console.log(produtosEmStock());
+console.log(produtosEmStockPrecoMenorCem());
