@@ -60,3 +60,16 @@ const datasFormatadas = datas.map(data => {
 });
 
 console.log(datasFormatadas);
+
+
+
+// ============================================================
+// TEMA 3: filter() - 2 EXERCÍCIOS
+// ============================================================
+// Exercício 3.2: Filtrar strings longas
+// Filtre apenas as palavras com mais de 5 caracteres
+const palavras = ["JavaScript", "HTML", "CSS", "Python", "Java", "C"];
+
+const palavrasLongas = palavras.filter(palavra => palavra.length > 5);
+
+console.log(palavrasLongas)
