@@ -33,9 +33,16 @@ const inventario = [
 
 
 //- map para criar lista de preços com IVA (para facilitar considere que todos os produtos pagam 23% de IVA);
-function precosIVA() {
-  return inventario.map(produto => {const precoComIVA = (produto.preco * 1.23).toFixed(2);
-    return { nome: produto.nome, precoComIVA: precoComIVA };
-  });
+// function precosIVA() {
+//   return inventario.map(produto => {const precoComIVA = (produto.preco * 1.23).toFixed(2);
+//     return { nome: produto.nome, precoComIVA: precoComIVA };
+//   });
+// }
+// console.log(precosIVA())
+
+//- reduce para calcular o valor total do inventário.
+function totalInventario(){
+    return inventario.reduce((total, produto) => total + produto.preco, 0);
 }
-console.log(precosIVA())
+
+console.log(totalInventario());
