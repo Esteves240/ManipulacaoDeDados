@@ -135,3 +135,26 @@ const mediaPositiva = alunos.every(nota=> nota.media >= 9.5)
 
 console.log(mediaPositiva)
 
+
+
+// ============================================================
+// TEMA 5: reduce() - 3 EXERCÍCIOS
+// ============================================================
+console.log("--- TEMA 5: reduce() ---\n");
+// Exercício 5.1: Calcular média de idades
+// Use reduce para calcular a média de idade dos utilizadores
+console.log("Exercício 5.1: Média de idades");
+const usuarios = [
+{ nome: "João", idade: 25 },
+{ nome: "Maria", idade: 30 },
+{ nome: "Pedro", idade: 28 },
+{ nome: "Ana", idade: 22 }
+];
+
+const somaIdades = usuarios.reduce((acumulador, pessoa) => {
+  return acumulador + pessoa.idade;
+}, 0);
+
+const mediaIdades = somaIdades / usuarios.length;
+
+console.log(mediaIdades);
